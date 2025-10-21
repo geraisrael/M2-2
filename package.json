@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "vuetify": "^3.10.5"
+  },
+  "devDependencies": {
+    "deepmerge": "^4.3.1",
+    "sass": "^1.93.2",
+    "sass-loader": "^16.0.5"
+  }
+}
